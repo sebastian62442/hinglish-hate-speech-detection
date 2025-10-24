@@ -1,0 +1,85 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# PyCharm
+.idea/
+*.iml
+
+# Data files (optional - keep raw data private)
+*.csv
+agr_hi_train.csv
+agr_hi_dev.csv
+
+# Keep processed/result files (comment out if you want to upload CSVs)
+# processed_data.csv
+# model_results.csv
+
+# Model files
+*.pkl
+*.h5
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+```
+
+5. **Save the file** (Ctrl+S)
+
+---
+
+### **Step 3: Connect to Your GitHub Repository**
+
+1. Go to **VCS** → **Git** → **Remotes** (or **Git** menu → **Manage Remotes**)
+2. Click the **+** button to add a remote
+3. **Name:** `origin`
+4. **URL:** `https://github.com/sebastian62442/hinglish-hate-speech-detection.git`
+5. Click **OK**
+
+---
+
+### **Step 4: Add Files to Git**
+
+1. Go to **VCS** → **Commit** (or press **Ctrl+K** / **Cmd+K** on Mac)
+2. You'll see the **Commit window** on the left side
+3. **Check the boxes** for files you want to commit:
+   - ✅ `hinglish_taining_LR_SVM.py` (your main code)
+   - ✅ `.gitignore`
+   - ✅ `README.md` (if you created one)
+   - ✅ Result files:
+     - `model_results.csv`
+     - `lr_detailed_results.csv`
+     - `svm_detailed_results.csv`
+   - ✅ Visualization files:
+     - `class_distribution.png`
+     - `confusion_matrix_lr.png`
+     - `confusion_matrix_svm.png`
+     - `model_comparison.png`
+   - ❌ **Uncheck** large data files (`agr_hi_train.csv`, `agr_hi_dev.csv`) - they're too big for GitHub
+
+---
+
+### **Step 5: Commit Your Changes**
+
+1. In the **Commit window**, find the **commit message box** at the bottom
+2. Type a commit message:
+```
+   Week 10 Update: Baseline models for Hinglish hate speech detection
+
+   - Implemented Logistic Regression with TF-IDF features
+   - Implemented SVM with character n-grams
+   - Achieved Macro F1 of 0.548 on TRAC dataset
+   - Added preprocessing pipeline for romanized Hindi
+   - Generated evaluation visualizations
