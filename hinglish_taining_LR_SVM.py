@@ -1,10 +1,3 @@
-"""
-Complete code for Hinglish Hate Speech Detection - TRAC Dataset
-Week 10 Project Update
-
-Run this script after placing TRAC dataset file in the same folder
-"""
-
 import pandas as pd
 import numpy as np
 import re
